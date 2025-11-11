@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import SkillBadge from "@/components/SkillBadge";
 import { Download, Code2, Palette, Globe, Database, GitBranch, Figma } from "lucide-react";
 import { SiReact, SiTailwindcss, SiNodedotjs, SiMongodb, SiGit, SiFigma } from "react-icons/si";
-import profileImage from "@assets/generated_images/Professional_developer_headshot_portrait_14439014.png";
+import profileImage from "@assets/1000990282_1762882448981.jpg";
 
 export default function About() {
   const skills = [

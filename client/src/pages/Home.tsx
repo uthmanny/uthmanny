@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
 import { Link } from "wouter";
 import { useEffect, useState } from "react";
-import profileImage from "@assets/generated_images/Professional_developer_headshot_portrait_14439014.png";
+import profileImage from "@assets/1000990282_1762882448981.jpg";
 import heroBackground from "@assets/generated_images/Hero_section_background_pattern_4f196251.png";
 
 export default function Home() {
